@@ -7,11 +7,13 @@ auto_update_extensions:
 auto_update: false
 buffer_font_size: 14.0
 buffer_line_height: standard
+cli_default_open_behavior: new_window
 collaboration_panel:
   button: false
   dock: left
 debugger:
   button: false
+default_open_behavior: new_window
 diagnostics:
   button: false
 disable_ai: true
@@ -64,9 +66,8 @@ project_panel:
   button: false
   dock: left
   entry_spacing: standard
-  folder_icons: false
   hide_gitignore: true
-restore_on_startup: last_workspace
+restore_on_startup: empty_tab
 rounded_selection: false
 scroll_beyond_last_line: 'off'
 search:

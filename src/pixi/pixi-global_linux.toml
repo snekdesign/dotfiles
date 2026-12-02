@@ -1,22 +1,16 @@
 version = 1
 
+[envs.file]
+channels = ['conda-forge']
+platform = 'linux-64'
+dependencies = { file = '*' }
+exposed = { file = 'file' }
+
 [envs.git]
 channels = ['conda-forge']
 platform = 'linux-64'
-dependencies = { git = '*' }
+dependencies = { git = '*', less = '*' }
 exposed = { git = 'git' }
-
-[envs.opencode]
-channels = ['https://prefix.dev/github-releases']
-platform = 'linux-64'
-dependencies = { opencode = '*' }
-exposed = { opencode = 'opencode' }
-
-[envs.ripgrep]
-channels = ['conda-forge']
-platform = 'linux-64'
-dependencies = { ripgrep = '*' }
-exposed = { rg = 'rg' }
 
 [envs.unzip]
 channels = ['conda-forge']

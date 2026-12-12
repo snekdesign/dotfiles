@@ -9,7 +9,7 @@ exposed = { file = 'file' }
 [envs.git]
 channels = ['conda-forge']
 platform = 'linux-64'
-dependencies = { git = '*', less = '*' }
+dependencies = { git = '*', less = '*', openssh = '*' }
 exposed = { git = 'git' }
 
 [envs.unzip]
